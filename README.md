@@ -22,7 +22,7 @@ NuGet Gallery: [Xiting.Atomic](https://www.nuget.org/packages/Xiting.Atomic/)
 - 📋 **AtomicOperationResult 枚举** — 原子操作结果（`AlreadySet`/`PredicateFailed`/`RaceCondition`/`Success`）
 - 📦 **NuGet 发布** — 推 `v*` tag 自动构建、测试，并通过 Trusted Publishing (OIDC) 发布到 [nuget.org](https://www.nuget.org/packages/Xiting.Atomic)
 - 🔒 **API 契约固定** — PublicAPI 分析器 + PackageValidation 基线对比，防止意外破坏公共 API
-- 🧪 **完善的单元测试** — xUnit v3 + Moq + coverlet，覆盖常规与并发场景
+- 🧪 **完善的单元测试** — xUnit v3 + Moq，覆盖常规与并发场景
 - 🔁 **CI/CD 自动化** — GitHub Actions 自动构建、测试、CodeQL 安全分析、Release 发布
 - 📦 **依赖自动更新** — Dependabot 自动更新 NuGet 与 Actions 依赖，保持依赖最新
 
