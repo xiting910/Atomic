@@ -8,7 +8,6 @@
 
 # 测试结果
 TestResults/
-!TestResults/*.trx
 
 # NuGet
 *.nupkg
